@@ -109,3 +109,29 @@
   bottom: -20px !important;
   right: 8px !important;
 }
+
+/* Dos fotos apaisadas, una debajo de la otra, con epígrafe */
+.reveal .slides section .pila-fotos {
+  text-align: center;
+  margin-top: 14px;
+}
+
+.reveal .slides section .pila-fotos img.foto {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.reveal .slides section .pila-fotos img.foto[src*="2023"] {
+  height: 190px;
+}
+
+.reveal .slides section .pila-fotos img.foto[src*="2026"] {
+  height: 262px;
+}
+
+.reveal .slides section .pila-fotos p {
+  margin: 4px 0 12px 0;
+  font-size: 0.75em;
+}

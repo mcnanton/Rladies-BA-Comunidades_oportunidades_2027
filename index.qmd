@@ -138,6 +138,20 @@ Todo empieza en <https://contributor.r-project.org>
 - **Hay becas** para viaje y alojamiento.
 - Alientan especialmente a autonominarse a integrantes de **RLadies+, rainbowR o LatinR**.
 
+## R Project Sprint: ediciones anteriores {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-devel/r-devel.github.io/main/assets/img/Rlogo.png" class="logo-seccion nostretch" alt="Logo de R">
+
+::: {.pila-fotos}
+<img src="img/RSprint2023.png" class="foto nostretch" alt="Foto grupal de participantes del R Project Sprint 2023">
+
+R Project Sprint 2023
+
+<img src="img/rsprint2026.jpg" class="foto nostretch" alt="Foto grupal de participantes del R Project Sprint 2026">
+
+R Project Sprint 2026
+:::
+
 ## rainbowR {.title-bar}
 
 <img src="https://raw.githubusercontent.com/r-lgbtq/rainbowr.org/main/images/rainbowR-hex.png" class="logo-seccion nostretch" alt="Logo de rainbowR">
