@@ -70,3 +70,42 @@
   margin: 0;
   height: 0;
 }
+
+/* Fotos para ilustrar */
+.reveal .slides section img.foto {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+  margin: 0 0 14px 0;
+  border-radius: 8px;
+}
+
+.reveal .slides section .fila-fotos,
+.reveal .slides section .fila-fotos p {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 0;
+}
+
+.reveal .slides section .fila-fotos {
+  margin-top: 40px;
+}
+
+.reveal .slides section .fila-fotos img.foto {
+  width: auto;
+  height: 320px;
+  margin: 0;
+}
+
+/* Logo conjunto de las tres organizaciones en el pie */
+.reveal .slide-logo {
+  height: 120px !important;
+  max-height: 120px !important;
+  width: auto !important;
+  bottom: -20px !important;
+  right: 8px !important;
+}
