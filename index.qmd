@@ -64,8 +64,8 @@ format:
 
 **Dónde ocurre en 2027**
 
-- **Santiago de Chile, 20 al 23 de julio de 2027**, en el Centro de Extensión UC de la Pontificia Universidad Católica de Chile.
-- **Por primera vez en Sudamérica**.
+- **Santiago de Chile, 20 al 23 de julio de 2027**
+- **Por primera vez en Sudamérica**(!!!)
 :::
 
 ::: {.column width="32%"}
@@ -89,8 +89,6 @@ format:
 | 15 de junio de 2027 | Cierra la inscripción |
 | 20 al 23 de julio de 2027 | Conferencia |
 
-- Web: <https://user2027.r-project.org>
-- Contacto: useR2027@r-project.org
 
 ## R Contributors {.title-bar}
 
@@ -98,7 +96,7 @@ format:
 
 **Qué es**
 
-- Una comunidad de personas que contribuyen, o aspiran a contribuir, al código central de R: el código y la documentación que se distribuyen como R base.
+- Una comunidad de personas que contribuyen, o aspiran a contribuir, al código de R base
 - La impulsa el R Contribution Working Group: una colaboración entre R Core, grupos de la comunidad de R (Forwards, el R Community Diversity and Inclusion Working Group, RLadies+ y MiR) e integrantes de la comunidad de R en general.
 - Objetivo del grupo: alentar a nuevas personas a contribuir a R core, con foco en diversidad e inclusión.
 
@@ -117,7 +115,6 @@ format:
 - **Grupo de trabajo**: está abierto a nuevos miembros. Cualquier persona de la comunidad de R que apoye sus objetivos puede involucrarse, desde comentar issues en GitHub hasta trabajar activamente en iniciativas.
 - **Lista de correo** del grupo de trabajo: para recibir invitaciones a los eventos y novedades.
 
-Todo empieza en <https://contributor.r-project.org>
 
 ## R Project Sprint 2027 {.title-bar}
 
@@ -126,17 +123,13 @@ Todo empieza en <https://contributor.r-project.org>
 **Qué es**
 
 - Un sprint que reúne a contribuyentes principiantes y con experiencia para trabajar, junto a integrantes del R Core Team, en contribuciones a R base.
-- Quienes recién empiezan reciben mentoría antes del evento.
 
-**Dónde ocurre en 2027**
-
-- **Boston, Estados Unidos, en abril de 2027**.
+**Dónde ocurre en 2027**: Boston, Estados Unidos, en abril.
 
 **Cómo se participa**
 
 - [Formulario e información](https://contributor.r-project.org/r-project-sprint-2027/): la autonominación cierra el **viernes 4 de diciembre**.
-- **Hay becas** para viaje y alojamiento.
-- Alientan especialmente a autonominarse a integrantes de **RLadies+, rainbowR o LatinR**.
+- **Hay becas** para viaje y alojamiento. - Alientan especialmente a autonominarse a integrantes de **RLadies+, rainbowR o LatinR**.
 
 ## R Project Sprint: ediciones anteriores {.title-bar}
 
@@ -162,7 +155,6 @@ R Project Sprint 2026
 **Qué es**
 
 - Una comunidad que apoya, promueve y conecta a personas LGBTQ+ que programan en R, y que difunde temas LGBTQ+ mediante activismo basado en datos.
-- Una comunidad amigable y segura, que ofrece oportunidades para que personas LGBTQ+ con interés en R se encuentren, charlen y aprendan.
 - Actividades e iniciativas: encuentros mensuales, el programa de "buddies" y un club de lectura.
 
 **Dónde pasan las cosas**
@@ -186,9 +178,8 @@ R Project Sprint 2026
 
 ::: {.column width="62%"}
 - Conferencia virtual, **8 y 9 de junio de 2027**.
-- Reúne a personas LGBTQ+ que usan R, y a sus aliadas y aliados.
+- Reúne a personas LGBTQ+ que usan R, y a aliadxs.
 - Habrá charlas, talleres virtuales y encuentros sociales virtuales.
-- No hace falta ser LGBTQ+ para asistir.
 - Convocatoria de propuestas e inscripción: fechas a confirmar.
 - Hay un formulario para sumarse al comité organizador.
 :::

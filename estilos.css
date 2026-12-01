@@ -123,11 +123,11 @@
   margin: 0 auto;
 }
 
-.reveal .slides section .pila-fotos img.foto[src*="2023"] {
+.reveal .slides section .pila-fotos img.foto[alt*="2023"] {
   height: 190px;
 }
 
-.reveal .slides section .pila-fotos img.foto[src*="2026"] {
+.reveal .slides section .pila-fotos img.foto[alt*="2026"] {
   height: 262px;
 }
 
