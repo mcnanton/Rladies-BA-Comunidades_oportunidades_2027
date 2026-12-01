@@ -1,0 +1,207 @@
+---
+title: "Comunidades y oportunidades 2027"
+subtitle: "Dónde encontrarnos y cómo participar en el mundo de R"
+author: "RLadies+ Buenos Aires"
+lang: es
+format:
+  glamour-revealjs:
+    footer: "RLadies+ Buenos Aires | rladies.org"
+    logo: _extensions/glamour/logos/logo-horizontal.svg
+    logo-alt: "Logo de RLadies+"
+    title-slide-attributes:
+      class: elaborate-title
+    css: estilos.css
+    auto-stretch: false
+    slide-number: true
+    smaller: true
+    scrollable: true
+    embed-resources: true
+---
+
+## LatinR 2027 {.title-bar}
+
+<img src="https://raw.githubusercontent.com/LatinR/web-LatinR2024/main/img/logo.png" class="logo-seccion nostretch" alt="Logo de LatinR">
+
+**Qué es**
+
+- La Conferencia Latinoamericana sobre Uso de R en Investigación + Desarrollo.
+- La primera edición fue en Buenos Aires, en 2018. Siguieron Santiago de Chile (2019), ediciones virtuales (2020, 2021 y 2022), Montevideo (2023), ediciones en línea (2024 y 2025) y Medellín (2026).
+
+**Dónde ocurre en 2027**
+
+- Según el sitio de useR! 2027, esa conferencia será también la **décima edición de LatinR**: Santiago de Chile, 20 al 23 de julio de 2027.
+- El sitio de LatinR todavía no publica información sobre 2027.
+
+**Cómo se participa**
+
+- Con las fechas que publica useR! 2027 (siguientes diapositivas).
+- Sitio oficial de LatinR: <https://latinr.org>
+
+## useR! 2027 {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-devel/r-devel.github.io/main/assets/img/Rlogo.png" class="logo-seccion nostretch" alt="Logo de R">
+
+**Qué es**
+
+- La conferencia anual de la comunidad de R.
+- Desde 2004 reúne a personas que usan y desarrollan R, de la industria y la academia, para charlas, tutoriales y networking.
+- Es un evento sin fines de lucro, organizado por personas voluntarias y apoyado por la R Foundation.
+
+**Dónde ocurre en 2027**
+
+- **Santiago de Chile, 20 al 23 de julio de 2027**, en el Centro de Extensión UC.
+- Anfitriona: Facultad de Matemáticas, Pontificia Universidad Católica de Chile.
+- **Por primera vez en Sudamérica**.
+- Será también la décima edición de LatinR.
+
+## useR! 2027: cómo se participa {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-devel/r-devel.github.io/main/assets/img/Rlogo.png" class="logo-seccion nostretch" alt="Logo de R">
+
+| Fecha | Qué pasa |
+|---|---|
+| 15 de diciembre de 2026 | Abre la convocatoria de propuestas |
+| 30 de enero de 2027 | Cierra la convocatoria de propuestas |
+| Principios de marzo de 2027 | Notificación de aceptación |
+| 15 de marzo de 2027 | Abre la inscripción |
+| 15 de junio de 2027 | Cierra la inscripción |
+| 20 al 23 de julio de 2027 | Conferencia |
+
+- Web: <https://user2027.r-project.org>
+- Contacto: useR2027@r-project.org
+- El sitio anuncia que habrá más detalles próximamente.
+
+## R Contributors {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-devel/r-devel.github.io/main/assets/img/Rlogo.png" class="logo-seccion nostretch" alt="Logo de R">
+
+**Qué es**
+
+- Un sitio mantenido por la comunidad para personas interesadas en contribuir al código central de R: el código y la documentación que se distribuyen como R base.
+- Lo mantiene el R Contribution Working Group: una colaboración entre R Core, grupos de la comunidad de R (Forwards, el R Community Diversity and Inclusion Working Group, RLadies+ y MiR) e integrantes de la comunidad de R en general.
+- Objetivo del grupo: alentar a nuevas personas a contribuir a R core, con foco en diversidad e inclusión.
+
+**Dónde ocurre en 2027**
+
+- En línea: chat en Zulip, Office Hours mensuales y reuniones del grupo de trabajo por Zoom cada 1 o 2 meses.
+- Presencial: el **R Project Sprint 2027**, en Boston.
+
+## R Contributors: ¡sumate! {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-devel/r-devel.github.io/main/assets/img/Rlogo.png" class="logo-seccion nostretch" alt="Logo de R">
+
+- **Zulip**: sumate al chat para conversar con quienes ya contribuyen a R y con quienes aspiran a hacerlo. Toda persona interesada es bienvenida.
+- **Para aprender a contribuir**: leé la R Development Guide, seguí un tutorial o asistí a un evento.
+- **Office Hours**: encuentros mensuales en línea, de asistencia libre, para ayudar a empezar a contribuir a R. Reciben tanto a personas totalmente nuevas como a contribuyentes con experiencia.
+- **Grupo de trabajo**: está abierto a nuevos miembros. Cualquier persona de la comunidad de R que apoye sus objetivos puede involucrarse, desde comentar issues en GitHub hasta trabajar activamente en iniciativas.
+- **Lista de correo** del grupo de trabajo: para recibir invitaciones a los eventos y novedades.
+
+Todo empieza en <https://contributor.r-project.org>
+
+## R Project Sprint 2027 {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-devel/r-devel.github.io/main/assets/img/Rlogo.png" class="logo-seccion nostretch" alt="Logo de R">
+
+**Qué es**
+
+- Un sprint que reúne a contribuyentes principiantes y con experiencia para trabajar junto a integrantes del R Core Team.
+- Se trabaja de manera colaborativa en contribuciones a R base y a la infraestructura relacionada.
+- Quienes recién empiezan reciben mentoría antes del evento.
+
+**Dónde ocurre en 2027**
+
+- **Boston, Estados Unidos**, durante 3 días en la semana del **lunes 12 de abril de 2027** (fechas exactas a definir).
+- La participación presencial es la opción por defecto; puede admitirse un número reducido de participantes remotos.
+
+## R Project Sprint: cómo se participa {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-devel/r-devel.github.io/main/assets/img/Rlogo.png" class="logo-seccion nostretch" alt="Logo de R">
+
+- Participan personas invitadas y autonominadas. La autonominación es con el formulario de postulación, hasta el **viernes 4 de diciembre**.
+- Criterio principal: buen conocimiento de programación en R y un gran interés en contribuir.
+- Habilidades que solo algunas personas tendrán: programar en C, clases y métodos S3/S4, compilar R desde el código fuente.
+- **Hay financiamiento** para viaje y alojamiento. Almuerzo y refrigerios para todas las personas participantes.
+- Alientan especialmente a autonominarse a integrantes de **RLadies+, rainbowR o LatinR** y a quienes se identifiquen como parte de un grupo subrepresentado entre quienes contribuyen a R.
+- Visa: el sitio remite al US Visa Wizard para saber si hace falta.
+
+Formulario e información: <https://contributor.r-project.org/r-project-sprint-2027/>
+
+## rainbowR {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-lgbtq/rainbowr.org/main/images/rainbowR-hex.png" class="logo-seccion nostretch" alt="Logo de rainbowR">
+
+**Qué es**
+
+- Una comunidad que apoya, promueve y conecta a personas LGBTQ+ que programan en R, y que difunde temas LGBTQ+ mediante activismo basado en datos.
+- Una comunidad amigable y segura, que ofrece oportunidades para que personas LGBTQ+ con interés en R se encuentren, charlen y aprendan.
+- Actividades e iniciativas: encuentros mensuales, el programa de "buddies" y un club de lectura.
+
+**Dónde ocurre en 2027**
+
+- Los encuentros son en línea, por Zoom.
+- **Conferencia rainbowR 2027**: virtual, 8 y 9 de junio de 2027.
+
+## rainbowR: ¡sumate! {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-lgbtq/rainbowr.org/main/images/rainbowR-hex.png" class="logo-seccion nostretch" alt="Logo de rainbowR">
+
+- Si sos LGBTQ+ y querés unirte a la comunidad: completá el formulario "join" en <https://rainbowr.org>. Vas a recibir un mail personal de bienvenida y una invitación al Slack.
+- Toda persona, LGBTQ+ o no, interesada en promover a las personas y los temas LGBTQ+ en la comunidad de R y más allá, es bienvenida a seguirlos e interactuar en Mastodon, Bluesky o LinkedIn.
+- A sus amistades hetero y cis les agradecen su apoyo, por ejemplo compartiendo su información y publicaciones en redes y contándoles de rainbowR a amistades y colegas.
+
+## rainbowR: conferencia 2027 {.title-bar}
+
+<img src="https://raw.githubusercontent.com/r-lgbtq/rainbowr.org/main/images/rainbowR-hex.png" class="logo-seccion nostretch" alt="Logo de rainbowR">
+
+- Conferencia virtual, **8 y 9 de junio de 2027**. Están en las primeras etapas de la organización.
+- Reúne a personas LGBTQ+ que usan R, y a sus aliadas y aliados, para promover su trabajo y fomentar conexiones en la comunidad.
+- Habrá charlas, talleres virtuales y encuentros sociales virtuales.
+- Es para cualquier persona interesada en R o en analizar datos para entender temas LGBTQ+. No hace falta ser LGBTQ+ para asistir.
+- Convocatoria de propuestas e inscripción: fechas a confirmar.
+- Para ayudar a organizarla hay un formulario de nominación al comité organizador.
+
+Sitio de la conferencia: <https://r-lgbtq.github.io/conference2027/>
+
+## posit::conf(2027) {.title-bar}
+
+**Qué es**
+
+- La conferencia anual de ciencia de datos de Posit, para aprender, crecer y conectar con una comunidad global de personas que hacen ciencia de datos.
+
+**Dónde ocurre en 2027**
+
+- **Seattle, 13 al 15 de septiembre de 2027**.
+
+**Cómo se participa**
+
+- Con entrada. El sitio indica que las entradas "super early bird" salen a principios del primer trimestre.
+- El sitio ofrece suscribirse a las novedades de posit::conf(2027).
+
+Web: <https://conf.posit.co>
+
+## Calendario 2027 {.title-bar}
+
+| Cuándo | Qué | Dónde |
+|---|---|---|
+| **4 de diciembre de 2026** | Cierra la autonominación al R Project Sprint 2027 | En línea |
+| 15 de diciembre de 2026 al 30 de enero de 2027 | Convocatoria de propuestas de useR! 2027 | En línea |
+| 15 de marzo al 15 de junio | Inscripción a useR! 2027 | En línea |
+| Semana del 12 de abril | R Project Sprint 2027 | Boston, EE. UU. |
+| 8 y 9 de junio | Conferencia rainbowR 2027 | Virtual |
+| 20 al 23 de julio | useR! 2027, décima edición de LatinR | Santiago, Chile |
+| 13 al 15 de septiembre | posit::conf(2027) | Seattle, EE. UU. |
+
+## Fuentes {.title-bar}
+
+Toda la información sale de los sitios de cada comunidad o evento, consultados el 1 de diciembre de 2026:
+
+- LatinR: <https://latinr.org>
+- useR! 2027: <https://user2027.r-project.org>
+- R Contributors: <https://contributor.r-project.org>
+- R Project Sprint 2027: <https://contributor.r-project.org/r-project-sprint-2027/>
+- rainbowR: <https://rainbowr.org> y <https://r-lgbtq.github.io/conference2027/>
+- posit::conf: <https://conf.posit.co>
+
+## ¡Gracias! {.statement}
+
+¿Preguntas?

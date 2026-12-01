@@ -1,0 +1,72 @@
+/* Ajustes propios sobre el tema glamour de RLadies+ */
+
+/* Tipografía de marca (Poppins + Inconsolata) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Inconsolata:wght@400;700&display=swap');
+
+:root {
+  --r-main-font: 'Poppins', sans-serif;
+  --r-heading-font: 'Poppins', sans-serif;
+  --r-code-font: 'Inconsolata', monospace;
+  --r-link-color: #881ef9;
+  --r-link-color-hover: #6b0fd4;
+}
+
+.reveal,
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal .footer {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Portada: que el diseño ocupe toda la diapositiva,
+   así el texto no se pisa con la esquina violeta */
+.reveal .slides section#title-slide.elaborate-title {
+  top: 0 !important;
+  height: 100%;
+  box-sizing: border-box;
+  padding-top: 250px;
+}
+
+.reveal .slides section#title-slide.elaborate-title > * {
+  max-width: 85%;
+}
+
+.reveal .slides section#title-slide.elaborate-title h1.title {
+  font-size: 2em;
+  max-width: 62%;
+}
+
+/* Separadores violetas: pie, número y logo legibles */
+.reveal.has-dark-background .footer,
+.reveal.has-dark-background .footer p,
+.reveal.has-dark-background .slide-number,
+.reveal.has-dark-background .slide-number a {
+  color: #ededf4 !important;
+}
+
+.reveal.has-dark-background .slide-logo {
+  filter: brightness(0) invert(1);
+}
+
+/* Logo de cada comunidad o evento: insignia clara sobre la banda de título */
+.reveal .slides section.title-bar img.logo-seccion {
+  position: absolute !important;
+  top: 9px !important;
+  right: 12px !important;
+  left: auto !important;
+  height: 46px !important;
+  width: auto !important;
+  max-height: 46px !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 6px 14px;
+  box-sizing: content-box;
+  background: #f8f8fc;
+  border-radius: 10px;
+}
+
+.reveal .slides section.title-bar p:has(> img.logo-seccion) {
+  margin: 0;
+  height: 0;
+}
